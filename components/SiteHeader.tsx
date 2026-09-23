@@ -1,56 +1,36 @@
 "use client";
-
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
+import { lodgingUrl, whatsapp } from "@/lib/site";
+import { Arrow } from "./Editorial";
 
-const links = [
-  ["/cocina", "Cocina"],
-  ["/experiencia", "Experiencia"],
-  ["/historia", "Historia"],
-  ["/visitanos", "Visítanos"],
-];
-
-export const whatsapp = "https://wa.me/51946393256?text=Hola%20QuinuaQ,%20quisiera%20reservar%20una%20mesa";
-export const lodgingUrl = process.env.NEXT_PUBLIC_LODGING_URL ?? (process.env.NODE_ENV === "development" ? "http://localhost:3001" : "https://casitas.quinuaq.com");
-
-export function Logo() {
-  return (
-    <Link className="logo" href="/" aria-label="QuinuaQ, inicio">
-      <img src="/logo-quinuaq.png" alt="" />
-    </Link>
-  );
+const links = [["/cocina", "Cocina"], ["/experiencia", "El lugar"], ["/historia", "Nuestro propósito"], ["/visitanos", "Visítanos"]];
+export function Logo({ light = false }: { light?: boolean }) {
+  return <Link className={`brand${light ? " brand-light" : ""}`} href="/" aria-label="QuinuaQ, inicio"><span className="brand-image"><Image src="/logo-quinuaq.png" alt="QuinuaQ Restaurante" width={132} height={94} priority /></span></Link>;
 }
-
 export function SiteHeader() {
   const pathname = usePathname();
-  const menuRef = useRef<HTMLDetailsElement>(null);
-
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = () => dialogRef.current?.close();
+  useEffect(() => { dialogRef.current?.close(); }, [pathname]);
   useEffect(() => {
-    menuRef.current?.removeAttribute("open");
-  }, [pathname]);
-
-  return (
-    <header className="site-header">
-      <a className="skip-link" href="#main-content">Saltar al contenido</a>
-      <Logo />
-      <nav className="desktop-nav" aria-label="Navegación principal">
-        {links.map(([href, label]) => <Link href={href} key={href} aria-current={pathname === href ? "page" : undefined}>{label}</Link>)}
-        <a className="nav-property-switch" href={lodgingUrl}>Casitas <span>↗</span></a>
-      </nav>
-      <a className="header-book" href={whatsapp} target="_blank" rel="noreferrer">Reservar <span>↗</span></a>
-      <details className="mobile-menu" ref={menuRef}>
-        <summary aria-label="Abrir menú"><i /><i /><i /></summary>
-        <div className="mobile-panel">
-          <Logo />
-          <nav aria-label="Navegación móvil">
-            {links.map(([href, label], index) => <Link href={href} key={href} aria-current={pathname === href ? "page" : undefined}><small>0{index + 1}</small>{label}<span>↗</span></Link>)}
-            <a className="mobile-property-switch" href={lodgingUrl}><small>05</small>Casitas<span>↗</span></a>
-          </nav>
-          <a className="mobile-panel-book" href={whatsapp} target="_blank" rel="noreferrer">Reservar una mesa <span>↗</span></a>
-          <p>Quinua · Ayacucho · Perú</p>
-        </div>
-      </details>
-    </header>
-  );
+    if (!menuOpen) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => { document.body.style.overflow = previous; };
+  }, [menuOpen]);
+  return <header className="site-header">
+    <a className="skip-link" href="#main-content">Saltar al contenido</a>
+    <Logo />
+    <nav className="desktop-nav" aria-label="Navegación principal">{links.map(([href, label]) => <Link key={href} href={href} aria-current={pathname === href ? "page" : undefined}>{label}</Link>)}</nav>
+    <div className="header-actions"><a className="property-switch" href={lodgingUrl}>Casitas <Arrow diagonal /></a><a className="header-book" href={whatsapp} target="_blank" rel="noopener noreferrer">Reservar <Arrow diagonal /></a><button className="menu-toggle" aria-label="Abrir menú" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="navigation-dialog" onClick={() => { dialogRef.current?.showModal(); setMenuOpen(true); }}><span /><span /></button></div>
+    <dialog id="navigation-dialog" className="navigation-dialog" ref={dialogRef} onClose={() => setMenuOpen(false)} aria-label="Menú principal">
+      <div className="dialog-heading"><Logo /><button className="menu-close" onClick={closeMenu} aria-label="Cerrar menú">×</button></div>
+      <nav aria-label="Navegación móvil">{links.map(([href, label], i) => <Link key={href} href={href} onClick={closeMenu} aria-current={pathname === href ? "page" : undefined}><span className="nav-number">0{i + 1}</span>{label}<Arrow /></Link>)}<a href={lodgingUrl}><span className="nav-number">05</span>Casitas<Arrow diagonal /></a></nav>
+      <div className="dialog-footer"><a className="action action-solid" href={whatsapp} target="_blank" rel="noopener noreferrer">Reservar una mesa <Arrow diagonal /></a><p>Campo, cocina y comunidad.<br />Quinua · Ayacucho · Perú</p></div>
+    </dialog>
+  </header>;
 }

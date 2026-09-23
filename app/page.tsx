@@ -1,37 +1,23 @@
 import Link from "next/link";
-import { whatsapp } from "@/components/SiteHeader";
+import { Action, Arrow, Photo, VisitInvitation } from "@/components/Editorial";
+import { awardSource, lodgingUrl, whatsapp } from "@/lib/site";
 
 export default function Home() {
-  return (
-    <main>
-      <section className="home-hero">
-        <div className="home-hero-copy">
-          <p className="eyebrow">Restaurante de campo · Quinua, Ayacucho</p>
-          <h1>Ayacucho<br /><em>frente al valle.</em></h1>
-          <p>Cuy, trucha, papa nativa y quinua. Sabores de nuestra tierra, cocinados con respeto y servidos sin prisa.</p>
-          <div className="action-row"><a className="button solid" href={whatsapp} target="_blank" rel="noreferrer">Reservar <span>↗</span></a><Link className="text-action" href="/cocina">Conocer la carta <span>→</span></Link></div>
-          <div className="hero-details" aria-label="Información esencial"><span>Cocina ayacuchana</span><span>Quinua · 3.300 m</span></div>
-        </div>
-        <div className="home-hero-image"><img src="/images/b65272_img3f.jpg" alt="Mesa servida frente al valle de Quinua" fetchPriority="high" /><span>Campo, cocina y hospitalidad</span></div>
-      </section>
-
-      <section className="home-intro wrap">
-        <p className="section-index">01 · QUINUAQ</p>
-        <h2>Comer bien.<br />Mirar lejos.<br /><em>Quedarse.</em></h2>
-        <div><p>En el campo de Quinua, la cocina ayacuchana, el paisaje y la hospitalidad de nuestra gente se encuentran alrededor de una misma mesa.</p><Link className="arrow-link" href="/experiencia">Descubrir la experiencia <span>↗</span></Link></div>
-      </section>
-
-      <section className="home-feature">
-        <div className="feature-image"><img src="/images/b66433_img1f.jpg" alt="Platos y cócteles de QuinuaQ" loading="lazy" decoding="async" /></div>
-        <div className="feature-copy"><p className="eyebrow light">Nuestra cocina</p><h2>La memoria de casa,<br />servida de otro modo.</h2><p>Chicharrón ayacuchano, cuy, trucha, papa nativa, quinua y qapchi. Producto local, recetas queridas y una sensibilidad contemporánea.</p><Link className="button pale" href="/cocina">Explorar la carta <span>↗</span></Link></div>
-      </section>
-
-      <section className="home-links wrap">
-        <Link href="/experiencia"><small>El lugar</small><strong>Un día en el campo</strong><span>↗</span><img src="/images/b91870_img1f.jpg" alt="Terraza de QuinuaQ" loading="lazy" decoding="async" /></Link>
-        <Link href="/historia"><small>Nuestro propósito</small><strong>Cocinar abre caminos</strong><span>↗</span><img src="/images/b100259_img1f.jpg" alt="Formación de jóvenes cocineros" loading="lazy" decoding="async" /></Link>
-      </section>
-
-      <section className="reserve-band"><div><p className="eyebrow">Estamos a 10 minutos de la plaza</p><h2>Tu mesa en Quinua<br />te está esperando.</h2></div><div><p>Lunes y miércoles a domingo<br />9:30 a. m. — 5:00 p. m.</p><Link className="button dark" href="/visitanos">Planea tu visita <span>↗</span></Link></div></section>
-    </main>
-  );
+  return <main>
+    <section className="landscape-hero">
+      <Photo src="/images/atardecer-corazon-quinuaq.png" alt="El sol se despide del valle de Quinua, junto al mirador de QuinuaQ" priority sizes="100vw" />
+      <div className="hero-shade" />
+      <div className="landscape-content wrap"><p className="eyebrow">Restaurante de campo · Quinua, Ayacucho</p><h1>Ayacucho se siente<br /><em>en la mesa.</em></h1><p>Cocina con raíces. Un paisaje que invita a parar.<br className="desktop-break" /> Y una forma de recibir que nace del corazón.</p><div className="actions"><Action href={whatsapp} external variant="light">Reservar una mesa</Action><Action href="/cocina" variant="text">Descubrir la cocina</Action></div></div>
+      <div className="hero-bottom wrap"><span>Campo, cocina y comunidad</span><a href="#bienvenidos">Conoce QuinuaQ <span aria-hidden="true">↓</span></a></div>
+    </section>
+    <a className="recognition" href={awardSource} target="_blank" rel="noopener noreferrer"><span className="recognition-symbol" aria-hidden="true">✳</span><span><strong>Prácticas Sostenibles</strong><span>Perú, Mucho Gusto · Tacna 2026</span></span><span className="recognition-more">Un reconocimiento a nuestro propósito <Arrow diagonal /></span></a>
+    <section className="welcome wrap" id="bienvenidos"><div><p className="eyebrow">Bienvenidos a QuinuaQ</p><h2>Hay lugares a los que se viene<br /><em>para volver a conectar.</em></h2></div><div className="welcome-copy"><p>Con el sabor de nuestra tierra. Con la gente que queremos. Con las cosas que, sin hacer ruido, hacen bien.</p><p>En el campo de Quinua, te esperamos con cocina ayacuchana, una mesa frente al valle y un proyecto que abre oportunidades para jóvenes de nuestra región.</p></div></section>
+    <section className="chapters wrap" aria-label="Tres maneras de conocer QuinuaQ">
+      <Link className="chapter" href="/cocina"><Photo src="/images/b65272_img3f.jpg" alt="Una mesa de QuinuaQ con platos, flores y bebidas frente al valle" position="50% 45%" /><div className="chapter-label"><span>01 / La cocina</span><Arrow /></div><h3>El sabor de nuestra tierra.</h3><p>Productos locales, recetas queridas y el placer de compartir.</p></Link>
+      <Link className="chapter" href="/historia"><Photo src="/images/b65269_img1f.jpg" alt="Jóvenes del centro de formación preparando platos en la cocina" position="62% center" /><div className="chapter-label"><span>02 / El propósito</span><Arrow /></div><h3>Una mesa que abre caminos.</h3><p>Conoce la historia y las personas que dan sentido a cada servicio.</p></Link>
+      <a className="chapter" href={lodgingUrl}><Photo src="/images/atardecer-corazon-quinuaq.png" alt="El paisaje de Quinua al atardecer" position="62% center" /><div className="chapter-label"><span>03 / Casitas QuinuaQ</span><Arrow diagonal /></div><h3>Quédate un poco más.</h3><p>Descubre nuestras opciones para pasar la noche en Quinua.</p></a>
+    </section>
+    <section className="purpose-note"><div className="wrap"><p className="eyebrow">La hospitalidad tiene un propósito</p><h2>Comer bien también<br />puede <em>hacer bien.</em></h2><p>Somos restaurante y centro de formación. Junto a Mama Alice, la cocina se convierte en un oficio, una oportunidad y un futuro posible.</p><Action href="/historia" variant="text">Esta es nuestra historia</Action></div></section>
+    <VisitInvitation />
+  </main>;
 }
