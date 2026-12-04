@@ -1,0 +1,1653 @@
+{
+ "url": "http://127.0.0.1:3000",
+ "at": "2026-10-16T19:57:20.391Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.75,
+    0.34,
+    0.33,
+    0.3,
+    0.4,
+    0.81
+   ],
+   "motion": {
+    "elements": 14,
+    "css": 13,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5152,
+     "screens": 5.7,
+     "words": 395,
+     "img": 8,
+     "video": 0,
+     "canvas": 0,
+     "svg": 22,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fb65272_img3f.jpg&w=1080&q=",
+      "image?url=%2Fimages%2Fb66433_img1f.jpg&w=750&q=7",
+      "image?url=%2Fimages%2Fb65268_img1f.jpg&w=750&q=7",
+      "image?url=%2Fimages%2Fatardecer-corazon-quinuaq.",
+      "image?url=%2Fimages%2Fb100259_img1f.jpg&w=750&q="
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "Cocina ayacuchana",
+     "words": 2,
+     "chars": 17,
+     "lines": 2,
+     "size": 82,
+     "vw": 5.7,
+     "font": "Cormorant Garamond Variable",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.24,
+     "top": 236,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Cocina ayacuchana",
+     "words": 2,
+     "lines": 2,
+     "size": 82,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Cocina ayacuchana",
+      "words": 2,
+      "chars": 17,
+      "lines": 2,
+      "size": 82,
+      "vw": 5.7,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.24,
+      "top": 236,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Reserva tu mesa",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 34,
+      "vw": 2.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.23,
+      "top": 937,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Una mesa en el campo de Quinua",
+      "words": 7,
+      "chars": 30,
+      "lines": 2,
+      "size": 60.5,
+      "vw": 4.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.53,
+      "top": 1177,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nuestra cocina",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 61.9,
+      "vw": 4.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1675,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Visitas y celebraciones",
+      "words": 3,
+      "chars": 23,
+      "lines": 1,
+      "size": 61.9,
+      "vw": 4.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 2434,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Almorzar en Quinua",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.26,
+      "top": 2728,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Casitas QuinuaQ",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.93,
+      "top": 3485,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Restaurante y escuela",
+      "words": 3,
+      "chars": 21,
+      "lines": 2,
+      "size": 61.9,
+      "vw": 4.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.35,
+      "top": 3877,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Te esperamos en Quinua",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 4518,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Manrope Variable",
+       "share": 0.89,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.11,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      25,
+      27,
+      34,
+      40,
+      60,
+      61,
+      62,
+      64,
+      82
+     ],
+     "sizeCount": 14,
+     "notLoaded": [],
+     "body": {
+      "font": "Manrope Variable",
+      "size": 17,
+      "leading": 1.85,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.5
+     },
+     "measureChars": 79,
+     "max": {
+      "size": 82,
+      "vw": 5.7,
+      "font": "Cormorant Garamond Variable",
+      "text": "Cocinaayacuchana"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.13,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#fcfcfa",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.25,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#173e32",
+       "top": 96,
+       "hsl": {
+        "h": 162,
+        "s": 0.46,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#f1f2ee",
+       "top": 96,
+       "hsl": {
+        "h": 75,
+        "s": 0.13,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#102c25",
+       "top": 4740,
+       "hsl": {
+        "h": 165,
+        "s": 0.47,
+        "l": 0.12
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#28352f",
+       "share": 0.62
+      },
+      {
+       "color": "#fcfcfa",
+       "share": 0.18
+      },
+      {
+       "color": "#59635d",
+       "share": 0.1
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.05
+      },
+      {
+       "color": "#173e32",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#173e32",
+      "hsl": {
+       "h": 162,
+       "s": 0.46,
+       "l": 0.17
+      },
+      "fg": "#fcfcfa"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 3,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Saltar al contenido",
+      "Reservar",
+      "Reservar una mesa"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.45
+     }
+    ],
+    "nav": {
+     "links": 8,
+     "fixed": true,
+     "height": 96,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "manrope variable"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.87,
+    0.49,
+    0.54,
+    0.35,
+    0.81,
+    0.95
+   ],
+   "motion": {
+    "elements": 14,
+    "css": 13,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 5323,
+     "screens": 5.2,
+     "words": 387,
+     "img": 8,
+     "video": 0,
+     "canvas": 0,
+     "svg": 22,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fb65272_img3f.jpg&w=640&q=7",
+      "image?url=%2Fimages%2Fb66433_img1f.jpg&w=384&q=7",
+      "image?url=%2Fimages%2Fb65268_img1f.jpg&w=384&q=7",
+      "image?url=%2Fimages%2Fatardecer-corazon-quinuaq.",
+      "image?url=%2Fimages%2Fb100259_img1f.jpg&w=384&q="
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "Cocina ayacuchana",
+     "words": 2,
+     "chars": 17,
+     "lines": 2,
+     "size": 56,
+     "vw": 7.3,
+     "font": "Cormorant Garamond Variable",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.3,
+     "top": 239,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Cocina ayacuchana",
+     "words": 2,
+     "lines": 2,
+     "size": 56,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Cocina ayacuchana",
+      "words": 2,
+      "chars": 17,
+      "lines": 2,
+      "size": 56,
+      "vw": 7.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 239,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Reserva tu mesa",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 34,
+      "vw": 4.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.26,
+      "top": 869,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Una mesa en el campo de Quinua",
+      "words": 7,
+      "chars": 30,
+      "lines": 2,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1192,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nuestra cocina",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 42,
+      "vw": 5.5,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 1590,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Chaufa de quinua",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 1833,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "Lomo saltado",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 1939,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "Trucha al curry",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 27,
+      "vw": 3.5,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.37,
+      "top": 2022,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "Visitas y celebraciones",
+      "words": 3,
+      "chars": 23,
+      "lines": 2,
+      "size": 42,
+      "vw": 5.5,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.37,
+      "top": 2344,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Almorzar en Quinua",
+      "words": 3,
+      "chars": 18,
+      "lines": 2,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.24,
+      "top": 2613,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Casitas QuinuaQ",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 64,
+      "vw": 8.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3419,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Restaurante y escuela",
+      "words": 3,
+      "chars": 21,
+      "lines": 2,
+      "size": 42,
+      "vw": 5.5,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 3788,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Te esperamos en Quinua",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 44,
+      "vw": 5.7,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.5,
+      "top": 4482,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Manrope Variable",
+       "share": 0.89,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.11,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      25,
+      27,
+      34,
+      40,
+      42,
+      44,
+      56,
+      64
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Manrope Variable",
+      "size": 17,
+      "leading": 1.85,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.5
+     },
+     "measureChars": 79,
+     "max": {
+      "size": 64,
+      "vw": 8.3,
+      "font": "Cormorant Garamond Variable",
+      "text": "Casitas QuinuaQ"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.14,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Lunes y miércoles a domingo",
+      "above": "Reserva tu mesa",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 762
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#fcfcfa",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.25,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#173e32",
+       "top": 86,
+       "hsl": {
+        "h": 162,
+        "s": 0.46,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#f1f2ee",
+       "top": 86,
+       "hsl": {
+        "h": 75,
+        "s": 0.13,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#102c25",
+       "top": 4701,
+       "hsl": {
+        "h": 165,
+        "s": 0.47,
+        "l": 0.12
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#28352f",
+       "share": 0.61
+      },
+      {
+       "color": "#fcfcfa",
+       "share": 0.18
+      },
+      {
+       "color": "#59635d",
+       "share": 0.1
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.06
+      },
+      {
+       "color": "#173e32",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#173e32",
+      "hsl": {
+       "h": 162,
+       "s": 0.46,
+       "l": 0.17
+      },
+      "fg": "#fcfcfa"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 4,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Saltar al contenido",
+      "Reservar",
+      "Reservar una mesa",
+      "Consultar mesa"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.35
+     }
+    ],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 86,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "manrope variable"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.82,
+    0.61,
+    0.73,
+    0.61,
+    0.29,
+    0.59,
+    0.96,
+    0.96
+   ],
+   "motion": {
+    "elements": 14,
+    "css": 13,
+    "transitions": 0,
+    "scripted": 1,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 6339,
+     "screens": 7.5,
+     "words": 382,
+     "img": 8,
+     "video": 0,
+     "canvas": 0,
+     "svg": 22,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fb65272_img3f.jpg&w=640&q=7",
+      "image?url=%2Fimages%2Fb66433_img1f.jpg&w=640&q=7",
+      "image?url=%2Fimages%2Fb65268_img1f.jpg&w=640&q=7",
+      "image?url=%2Fimages%2Fatardecer-corazon-quinuaq.",
+      "image?url=%2Fimages%2Fb100259_img1f.jpg&w=640&q="
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": []
+    },
+    "hero": {
+     "text": "Cocina ayacuchana",
+     "words": 2,
+     "chars": 17,
+     "lines": 2,
+     "size": 48,
+     "vw": 12.3,
+     "font": "Cormorant Garamond Variable",
+     "weight": 400,
+     "tracking": -0.025,
+     "leading": 1.02,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.88,
+     "top": 424,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Cocina ayacuchana",
+     "words": 2,
+     "lines": 2,
+     "size": 48,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Cocina ayacuchana",
+      "words": 2,
+      "chars": 17,
+      "lines": 2,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.025,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 424,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Reserva tu mesa",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 840,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Una mesa en el campo de Quinua",
+      "words": 7,
+      "chars": 30,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1343,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nuestra cocina",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2193,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Chaufa de quinua",
+      "words": 3,
+      "chars": 16,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2393,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "Lomo saltado",
+      "words": 2,
+      "chars": 12,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2475,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "Trucha al curry",
+      "words": 3,
+      "chars": 15,
+      "lines": 1,
+      "size": 27,
+      "vw": 6.9,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2557,
+      "tag": "dt",
+      "kind": "heading"
+     },
+     {
+      "text": "Visitas y celebraciones",
+      "words": 3,
+      "chars": 23,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2756,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Almorzar en Quinua",
+      "words": 3,
+      "chars": 18,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.77,
+      "top": 3354,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Casitas QuinuaQ",
+      "words": 2,
+      "chars": 15,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3930,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Restaurante y escuela",
+      "words": 3,
+      "chars": 21,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4230,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Prácticas Sostenibles",
+      "words": 2,
+      "chars": 21,
+      "lines": 1,
+      "size": 25,
+      "vw": 6.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.65,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.8,
+      "top": 4553,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Te esperamos en Quinua",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": -0.02,
+      "leading": 1.06,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5107,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 3,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Manrope Variable",
+       "share": 0.89,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.11,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      15,
+      16,
+      25,
+      27,
+      34,
+      36,
+      44,
+      48
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Manrope Variable",
+      "size": 16,
+      "leading": 1.75,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 12.5
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 48,
+      "vw": 12.3,
+      "font": "Cormorant Garamond Variable",
+      "text": "Cocinaayacuchana"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.03,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Lunes y miércoles a domingo",
+      "above": "Reserva tu mesa",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 717
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#fcfcfa",
+     "bodyBgHsl": {
+      "h": 60,
+      "s": 0.25,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#173e32",
+       "top": 80,
+       "hsl": {
+        "h": 162,
+        "s": 0.46,
+        "l": 0.17
+       }
+      },
+      {
+       "color": "#f1f2ee",
+       "top": 80,
+       "hsl": {
+        "h": 75,
+        "s": 0.13,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#102c25",
+       "top": 5453,
+       "hsl": {
+        "h": 165,
+        "s": 0.47,
+        "l": 0.12
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#28352f",
+       "share": 0.61
+      },
+      {
+       "color": "#fcfcfa",
+       "share": 0.19
+      },
+      {
+       "color": "#59635d",
+       "share": 0.1
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.06
+      },
+      {
+       "color": "#173e32",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#173e32",
+      "hsl": {
+       "h": 162,
+       "s": 0.46,
+       "l": 0.17
+      },
+      "fg": "#fcfcfa"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 3,
+     "radius": 0,
+     "height": 49,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Saltar al contenido",
+      "Reservar",
+      "Reservar una mesa"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.37
+     }
+    ],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 80,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "manrope variable"
+    ]
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #fcfcfa, text #fcfcfa).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "14 different font sizes (13, 14, 15, 16, 17, 25, 27, 34, 40, 60, 61, 62, 64, 82).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Little motion: 14 element(s) moved while the page loaded and scrolled.",
+   "fix": "Give every section an entrance for its parts (not one fade of the whole block) and add one moving picture: a looping clip or a slow move on a photograph."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 768,
+   "message": "1 eyebrow/kicker label(s) above headings: \"Lunes y miércoles a domingo\" above \"Reserva tu mesa\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "F:\\PROYECTOS\\directorio\\QuinuaQ\\.impeccable\\review\\luxury-2026\\desktop-fold.jpg",
+   "pages": [
+    "F:\\PROYECTOS\\directorio\\QuinuaQ\\.impeccable\\review\\luxury-2026\\desktop-page-01.jpg",
+    "F:\\PROYECTOS\\directorio\\QuinuaQ\\.impeccable\\review\\luxury-2026\\desktop-page-02.jpg"
+   ]
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "F:\\PROYECTOS\\directorio\\QuinuaQ\\.impeccable\\review\\luxury-2026\\tablet-fold.jpg",
+   "pages": [
+    "F:\\PROYECTOS\\directorio\\QuinuaQ\\.impeccable\\review\\luxury-2026\\tablet-page-01.jpg"
+   ]
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "F:\\PROYECTOS\\directorio\\QuinuaQ\\.impeccable\\review\\luxury-2026\\mobile-fold.jpg",
+   "pages": [
+    "F:\\PROYECTOS\\directorio\\QuinuaQ\\.impeccable\\review\\luxury-2026\\mobile-page-01.jpg"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1368 @@
+{
+  "scope": "Hero and immediate booking controls only",
+  "views": [
+    {
+      "width": 1440,
+      "height": 900,
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 900
+        },
+        "page": {
+          "height": 5197,
+          "screens": 5.8,
+          "words": 381,
+          "img": 9,
+          "video": 0,
+          "canvas": 0,
+          "svg": 23,
+          "sections": 8,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 0,
+          "uiAbuse": false,
+          "realPictures": 3,
+          "videoCount": 0,
+          "uiPictures": 0,
+          "pictureSamples": [
+            "image?url=%2Fimages%2Fb65268_img1f.jpg&w=1080&q=",
+            "image?url=%2Fimages%2Fb91870_img1f.jpg&w=640&q=7",
+            "image?url=%2Fimages%2Fb66433_img1f.jpg&w=750&q=7"
+          ],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": []
+        },
+        "hero": {
+          "text": "Ayacucho a la mesa.",
+          "words": 4,
+          "chars": 19,
+          "lines": 2,
+          "size": 90,
+          "vw": 6.3,
+          "font": "Cormorant Garamond Variable",
+          "weight": 500,
+          "tracking": -0.03,
+          "leading": 0.98,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.43,
+          "top": 122,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Ayacucho a la mesa.",
+          "words": 4,
+          "lines": 2,
+          "size": 90,
+          "font": "Cormorant Garamond Variable"
+        },
+        "headings": [
+          {
+            "text": "Ayacucho a la mesa.",
+            "words": 4,
+            "chars": 19,
+            "lines": 2,
+            "size": 90,
+            "vw": 6.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 0.98,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.43,
+            "top": 122,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Quinua querida. Bienvenido a casa.",
+            "words": 5,
+            "chars": 34,
+            "lines": 2,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.41,
+            "top": 985,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "De esta tierra. Para tu mesa.",
+            "words": 6,
+            "chars": 29,
+            "lines": 2,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.34,
+            "top": 1459,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Tu forma de disfrutarlo.",
+            "words": 4,
+            "chars": 24,
+            "lines": 1,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.41,
+            "top": 2101,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "El campo sabe mejor.",
+            "words": 4,
+            "chars": 20,
+            "lines": 1,
+            "size": 44,
+            "vw": 3.1,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.24,
+            "top": 2419,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "El gusto de quedarse.",
+            "words": 4,
+            "chars": 21,
+            "lines": 2,
+            "size": 89.3,
+            "vw": 6.2,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.46,
+            "top": 3274,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Una mesa. Muchos futuros.",
+            "words": 4,
+            "chars": 25,
+            "lines": 2,
+            "size": 67.7,
+            "vw": 4.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.35,
+            "top": 3691,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Prácticas Sostenibles",
+            "words": 2,
+            "chars": 21,
+            "lines": 1,
+            "size": 28,
+            "vw": 1.9,
+            "font": "Cormorant Garamond Variable",
+            "weight": 400,
+            "tracking": 0,
+            "leading": 1.7,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.29,
+            "top": 4073,
+            "tag": "span",
+            "kind": "heading"
+          },
+          {
+            "text": "Te guardamos un lugar.",
+            "words": 4,
+            "chars": 22,
+            "lines": 2,
+            "size": 86.4,
+            "vw": 6,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.46,
+            "top": 4432,
+            "tag": "h2",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 9,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 4,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Manrope Variable",
+              "share": 0.9,
+              "mono": false
+            },
+            {
+              "family": "Cormorant Garamond Variable",
+              "share": 0.1,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            28,
+            44,
+            68,
+            86,
+            89,
+            90
+          ],
+          "sizeCount": 11,
+          "notLoaded": [],
+          "body": {
+            "font": "Manrope Variable",
+            "size": 17,
+            "leading": 1.65,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 10.6
+          },
+          "measureChars": 64,
+          "max": {
+            "size": 90,
+            "vw": 6.3,
+            "font": "Cormorant Garamond Variable",
+            "text": "Ayacuchoa la mesa."
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.03,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#f1f1ed",
+          "bodyBgHsl": {
+            "h": 60,
+            "s": 0.12,
+            "l": 0.94
+          },
+          "dark": false,
+          "sectionBgs": [
+            {
+              "color": "#f1f1ed",
+              "top": 88,
+              "hsl": {
+                "h": 60,
+                "s": 0.12,
+                "l": 0.94
+              }
+            },
+            {
+              "color": "#e4e7df",
+              "top": 1326,
+              "hsl": {
+                "h": 82,
+                "s": 0.14,
+                "l": 0.89
+              }
+            },
+            {
+              "color": "#183d32",
+              "top": 4352,
+              "hsl": {
+                "h": 162,
+                "s": 0.44,
+                "l": 0.17
+              }
+            },
+            {
+              "color": "#102c25",
+              "top": 4785,
+              "hsl": {
+                "h": 165,
+                "s": 0.47,
+                "l": 0.12
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#183d32",
+              "share": 0.65
+            },
+            {
+              "color": "#f1f1ed",
+              "share": 0.35
+            }
+          ],
+          "button": {
+            "bg": "#183d32",
+            "hsl": {
+              "h": 162,
+              "s": 0.44,
+              "l": 0.17
+            },
+            "fg": "#f1f1ed"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 10,
+          "inHero": 4,
+          "radius": 0,
+          "height": 56,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Saltar al contenido",
+            "Reservar",
+            "Reservar una mesa",
+            "Consultar mi mesa"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 6,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [
+          {
+            "type": "img",
+            "ratio": 0.25
+          },
+          {
+            "type": "img",
+            "ratio": 0.1
+          }
+        ],
+        "nav": {
+          "links": 8,
+          "fixed": false,
+          "height": 88,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "cormorant garamond variable",
+          "manrope variable"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "metrics": {
+        "viewport": {
+          "w": 768,
+          "h": 1024
+        },
+        "page": {
+          "height": 5387,
+          "screens": 5.3,
+          "words": 375,
+          "img": 9,
+          "video": 0,
+          "canvas": 0,
+          "svg": 23,
+          "sections": 8,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 0,
+          "uiAbuse": false,
+          "realPictures": 4,
+          "videoCount": 0,
+          "uiPictures": 0,
+          "pictureSamples": [
+            "image?url=%2Fimages%2Fb65268_img1f.jpg&w=640&q=7",
+            "image?url=%2Fimages%2Fb91870_img1f.jpg&w=256&q=7",
+            "image?url=%2Fimages%2Fb66433_img1f.jpg&w=384&q=7",
+            "image?url=%2Fimages%2Fb65268_img1f.jpg&w=384&q=7"
+          ],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": []
+        },
+        "hero": {
+          "text": "Ayacucho a la mesa.",
+          "words": 4,
+          "chars": 19,
+          "lines": 2,
+          "size": 64,
+          "vw": 8.3,
+          "font": "Cormorant Garamond Variable",
+          "weight": 500,
+          "tracking": -0.03,
+          "leading": 0.98,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "left",
+          "widthRatio": 0.42,
+          "top": 122,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Ayacucho a la mesa.",
+          "words": 4,
+          "lines": 2,
+          "size": 64,
+          "font": "Cormorant Garamond Variable"
+        },
+        "headings": [
+          {
+            "text": "Ayacucho a la mesa.",
+            "words": 4,
+            "chars": 19,
+            "lines": 2,
+            "size": 64,
+            "vw": 8.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 0.98,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.42,
+            "top": 122,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Quinua querida. Bienvenido a casa.",
+            "words": 5,
+            "chars": 34,
+            "lines": 2,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.43,
+            "top": 1100,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "De esta tierra. Para tu mesa.",
+            "words": 6,
+            "chars": 29,
+            "lines": 2,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.34,
+            "top": 1542,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Tu forma de disfrutarlo.",
+            "words": 4,
+            "chars": 24,
+            "lines": 1,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.5,
+            "top": 2089,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "El campo sabe mejor.",
+            "words": 4,
+            "chars": 20,
+            "lines": 2,
+            "size": 38,
+            "vw": 4.9,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "right",
+            "widthRatio": 0.21,
+            "top": 2298,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "El gusto de quedarse.",
+            "words": 4,
+            "chars": 21,
+            "lines": 2,
+            "size": 64,
+            "vw": 8.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.5,
+            "top": 3288,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Una mesa. Muchos futuros.",
+            "words": 4,
+            "chars": 25,
+            "lines": 2,
+            "size": 44,
+            "vw": 5.7,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.36,
+            "top": 3614,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Prácticas Sostenibles",
+            "words": 2,
+            "chars": 21,
+            "lines": 2,
+            "size": 28,
+            "vw": 3.6,
+            "font": "Cormorant Garamond Variable",
+            "weight": 400,
+            "tracking": 0,
+            "leading": 1.7,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.24,
+            "top": 4006,
+            "tag": "span",
+            "kind": "heading"
+          },
+          {
+            "text": "Te guardamos un lugar.",
+            "words": 4,
+            "chars": 22,
+            "lines": 2,
+            "size": 64,
+            "vw": 8.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "left",
+            "widthRatio": 0.5,
+            "top": 4418,
+            "tag": "h2",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 9,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 4,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Manrope Variable",
+              "share": 0.9,
+              "mono": false
+            },
+            {
+              "family": "Cormorant Garamond Variable",
+              "share": 0.1,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            28,
+            38,
+            44,
+            64
+          ],
+          "sizeCount": 9,
+          "notLoaded": [],
+          "body": {
+            "font": "Manrope Variable",
+            "size": 17,
+            "leading": 1.65,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 10.6
+          },
+          "measureChars": 37,
+          "max": {
+            "size": 64,
+            "vw": 8.3,
+            "font": "Cormorant Garamond Variable",
+            "text": "Ayacuchoa la mesa."
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.03,
+          "smallText": 0
+        },
+        "eyebrows": [],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#f1f1ed",
+          "bodyBgHsl": {
+            "h": 60,
+            "s": 0.12,
+            "l": 0.94
+          },
+          "dark": false,
+          "sectionBgs": [
+            {
+              "color": "#f1f1ed",
+              "top": 88,
+              "hsl": {
+                "h": 60,
+                "s": 0.12,
+                "l": 0.94
+              }
+            },
+            {
+              "color": "#e4e7df",
+              "top": 2256,
+              "hsl": {
+                "h": 82,
+                "s": 0.14,
+                "l": 0.89
+              }
+            },
+            {
+              "color": "#183d32",
+              "top": 4316,
+              "hsl": {
+                "h": 162,
+                "s": 0.44,
+                "l": 0.17
+              }
+            },
+            {
+              "color": "#102c25",
+              "top": 4749,
+              "hsl": {
+                "h": 165,
+                "s": 0.47,
+                "l": 0.12
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#183d32",
+              "share": 0.65
+            },
+            {
+              "color": "#f1f1ed",
+              "share": 0.35
+            }
+          ],
+          "button": {
+            "bg": "#183d32",
+            "hsl": {
+              "h": 162,
+              "s": 0.44,
+              "l": 0.17
+            },
+            "fg": "#f1f1ed"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 10,
+          "inHero": 4,
+          "radius": 0,
+          "height": 56,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Saltar al contenido",
+            "Reservar",
+            "Reservar una mesa",
+            "Consultar mi mesa"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 6,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [
+          {
+            "type": "img",
+            "ratio": 0.25
+          },
+          {
+            "type": "img",
+            "ratio": 0.1
+          }
+        ],
+        "nav": {
+          "links": 4,
+          "fixed": false,
+          "height": 88,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "cormorant garamond variable",
+          "manrope variable"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "page": {
+          "height": 6622,
+          "screens": 7.8,
+          "words": 375,
+          "img": 9,
+          "video": 0,
+          "canvas": 0,
+          "svg": 23,
+          "sections": 8,
+          "horizontalOverflow": 0,
+          "overflowCulprits": [],
+          "uiFragments": 0,
+          "uiAbuse": false,
+          "realPictures": 3,
+          "videoCount": 0,
+          "uiPictures": 0,
+          "pictureSamples": [
+            "image?url=%2Fimages%2Fb65268_img1f.jpg&w=640&q=7",
+            "image?url=%2Fimages%2Fb66433_img1f.jpg&w=640&q=7",
+            "image?url=%2Fimages%2Fb65268_img1f.jpg&w=640&q=7"
+          ],
+          "blendText": 0,
+          "sideScrollers": 0,
+          "brokenImages": [],
+          "emoji": []
+        },
+        "hero": {
+          "text": "Ayacucho a la mesa.",
+          "words": 4,
+          "chars": 19,
+          "lines": 2,
+          "size": 58,
+          "vw": 14.9,
+          "font": "Cormorant Garamond Variable",
+          "weight": 500,
+          "tracking": -0.03,
+          "leading": 0.98,
+          "upper": false,
+          "italic": false,
+          "mono": false,
+          "align": "left",
+          "position": "center",
+          "widthRatio": 0.9,
+          "top": 102,
+          "tag": "h1",
+          "kind": "heading"
+        },
+        "h1": {
+          "text": "Ayacucho a la mesa.",
+          "words": 4,
+          "lines": 2,
+          "size": 58,
+          "font": "Cormorant Garamond Variable"
+        },
+        "headings": [
+          {
+            "text": "Ayacucho a la mesa.",
+            "words": 4,
+            "chars": 19,
+            "lines": 2,
+            "size": 58,
+            "vw": 14.9,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 0.98,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 102,
+            "tag": "h1",
+            "kind": "heading"
+          },
+          {
+            "text": "Quinua querida. Bienvenido a casa.",
+            "words": 5,
+            "chars": 34,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 1202,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "De esta tierra. Para tu mesa.",
+            "words": 6,
+            "chars": 29,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 2139,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Tu forma de disfrutarlo.",
+            "words": 4,
+            "chars": 24,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 2539,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "El campo sabe mejor.",
+            "words": 4,
+            "chars": 20,
+            "lines": 1,
+            "size": 36,
+            "vw": 9.2,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.77,
+            "top": 3236,
+            "tag": "h3",
+            "kind": "heading"
+          },
+          {
+            "text": "El gusto de quedarse.",
+            "words": 4,
+            "chars": 21,
+            "lines": 2,
+            "size": 64,
+            "vw": 16.4,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 3817,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Una mesa. Muchos futuros.",
+            "words": 4,
+            "chars": 25,
+            "lines": 2,
+            "size": 44,
+            "vw": 11.3,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 4277,
+            "tag": "h2",
+            "kind": "heading"
+          },
+          {
+            "text": "Prácticas Sostenibles",
+            "words": 2,
+            "chars": 21,
+            "lines": 1,
+            "size": 28,
+            "vw": 7.2,
+            "font": "Cormorant Garamond Variable",
+            "weight": 400,
+            "tracking": 0,
+            "leading": 1.65,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.68,
+            "top": 4620,
+            "tag": "span",
+            "kind": "heading"
+          },
+          {
+            "text": "Te guardamos un lugar.",
+            "words": 4,
+            "chars": 22,
+            "lines": 2,
+            "size": 60,
+            "vw": 15.4,
+            "font": "Cormorant Garamond Variable",
+            "weight": 500,
+            "tracking": -0.03,
+            "leading": 1,
+            "upper": false,
+            "italic": false,
+            "mono": false,
+            "align": "left",
+            "position": "center",
+            "widthRatio": 0.9,
+            "top": 5281,
+            "tag": "h2",
+            "kind": "heading"
+          }
+        ],
+        "headingSummary": {
+          "count": 9,
+          "maxLines": 2,
+          "over2Lines": 0,
+          "statements": 0,
+          "centered": 0,
+          "medianWords": 4,
+          "mixedFontHeadings": 0
+        },
+        "type": {
+          "families": [
+            {
+              "family": "Manrope Variable",
+              "share": 0.9,
+              "mono": false
+            },
+            {
+              "family": "Cormorant Garamond Variable",
+              "share": 0.1,
+              "mono": false
+            }
+          ],
+          "familyCount": 2,
+          "sizes": [
+            13,
+            14,
+            15,
+            16,
+            17,
+            28,
+            36,
+            44,
+            58,
+            60,
+            64
+          ],
+          "sizeCount": 11,
+          "notLoaded": [],
+          "body": {
+            "font": "Manrope Variable",
+            "size": 16,
+            "leading": 1.65,
+            "weight": 400,
+            "tracking": 0,
+            "contrast": 10.6
+          },
+          "measureChars": 44,
+          "max": {
+            "size": 64,
+            "vw": 16.4,
+            "font": "Cormorant Garamond Variable",
+            "text": "El gustode quedarse."
+          },
+          "monoShare": 0,
+          "monoProseShare": 0,
+          "monoFamilies": [],
+          "monoSamples": [],
+          "microLabels": 0,
+          "microLabelShare": 0,
+          "microSamples": [],
+          "upperShare": 0,
+          "centerShare": 0.03,
+          "smallText": 0
+        },
+        "eyebrows": [
+          {
+            "text": "Chaufa de quinua, paisaje de Ayacucho.",
+            "above": "De esta tierra. Para tu mesa.",
+            "upper": false,
+            "tracked": false,
+            "mono": false,
+            "pill": false,
+            "size": 14,
+            "top": 2071
+          },
+          {
+            "text": "Ver la carta completa en PDF",
+            "above": "Tu forma de disfrutarlo.",
+            "upper": false,
+            "tracked": false,
+            "mono": false,
+            "pill": false,
+            "size": 15,
+            "top": 2425
+          },
+          {
+            "text": "Conocer nuestro propósito",
+            "above": "Prácticas Sostenibles",
+            "upper": false,
+            "tracked": false,
+            "mono": false,
+            "pill": false,
+            "size": 14,
+            "top": 4518
+          }
+        ],
+        "numbered": [],
+        "color": {
+          "bodyBg": "#f1f1ed",
+          "bodyBgHsl": {
+            "h": 60,
+            "s": 0.12,
+            "l": 0.94
+          },
+          "dark": false,
+          "sectionBgs": [
+            {
+              "color": "#f1f1ed",
+              "top": 76,
+              "hsl": {
+                "h": 60,
+                "s": 0.12,
+                "l": 0.94
+              }
+            },
+            {
+              "color": "#e4e7df",
+              "top": 448,
+              "hsl": {
+                "h": 82,
+                "s": 0.14,
+                "l": 0.89
+              }
+            },
+            {
+              "color": "#183d32",
+              "top": 5221,
+              "hsl": {
+                "h": 162,
+                "s": 0.44,
+                "l": 0.17
+              }
+            },
+            {
+              "color": "#102c25",
+              "top": 5781,
+              "hsl": {
+                "h": 165,
+                "s": 0.47,
+                "l": 0.12
+              }
+            }
+          ],
+          "textColors": [
+            {
+              "color": "#183d32",
+              "share": 0.65
+            },
+            {
+              "color": "#f1f1ed",
+              "share": 0.35
+            }
+          ],
+          "button": {
+            "bg": "#183d32",
+            "hsl": {
+              "h": 162,
+              "s": 0.44,
+              "l": 0.17
+            },
+            "fg": "#f1f1ed"
+          },
+          "lowContrast": []
+        },
+        "buttons": {
+          "count": 10,
+          "inHero": 3,
+          "radius": 0,
+          "height": 56,
+          "withShadow": 0,
+          "withGradient": 0,
+          "mono": 0,
+          "upper": 0,
+          "heroLabels": [
+            "Saltar al contenido",
+            "Reservar",
+            "Reservar una mesa"
+          ]
+        },
+        "surfaces": {
+          "shadowStatic": 0,
+          "shadowOverlay": 0,
+          "shadowSamples": [],
+          "gradients": 0,
+          "scrims": 0,
+          "gradientSamples": [],
+          "gradientText": 0,
+          "hairlines": 0,
+          "hairlineSamples": [],
+          "outlinedBoxes": 0,
+          "dashed": 0,
+          "blurred": 0,
+          "roundedBoxes": 0,
+          "boxRadius": 0,
+          "squareMedia": 5,
+          "roundedMedia": 0,
+          "mediaRadius": 0,
+          "textShadow": 0,
+          "cardRows": []
+        },
+        "heroMedia": [
+          {
+            "type": "img",
+            "ratio": 0.36
+          }
+        ],
+        "nav": {
+          "links": 4,
+          "fixed": false,
+          "height": 76,
+          "floatingPill": false,
+          "blur": false
+        },
+        "fontsLoaded": [
+          "cormorant garamond variable",
+          "manrope variable"
+        ]
+      }
+    }
+  ]
+}

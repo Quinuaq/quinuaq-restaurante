@@ -1,0 +1,1314 @@
+{
+ "url": "http://127.0.0.1:3000",
+ "at": "2026-10-16T17:32:28.894Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.83,
+    0.84,
+    0.64,
+    1
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 3551,
+     "screens": 3.9,
+     "words": 319,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 21,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fb65272_img3f.jpg&w=828&q=7",
+      "image?url=%2Fimages%2Fb66433_img1f.jpg&w=750&q=7",
+      "image?url=%2Fimages%2Fb91870_img1f.jpg&w=750&q=7",
+      "image?url=%2Fimages%2Fatardecer-corazon-quinuaq."
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✳"
+     ]
+    },
+    "hero": {
+     "text": "Una tierra. Una mesa. Muchas historias.",
+     "words": 6,
+     "chars": 39,
+     "lines": 3,
+     "size": 77.8,
+     "vw": 5.4,
+     "font": "Cormorant Garamond Variable",
+     "weight": 500,
+     "tracking": -0.035,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.39,
+     "top": 234,
+     "mixedFonts": [
+      "Cormorant Garamond Variable",
+      "Cormorant Garamond Variable italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Una tierra. Una mesa. Muchas historias.",
+     "words": 6,
+     "lines": 3,
+     "size": 77.8,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Una tierra. Una mesa. Muchas historias.",
+      "words": 6,
+      "chars": 39,
+      "lines": 3,
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 234,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "✳",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.02,
+      "top": 828,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Ven por la cocina. Vuelve por lo que sientes.",
+      "words": 9,
+      "chars": 45,
+      "lines": 2,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 1034,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "De esta tierra. Para tu mesa.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.36,
+      "top": 1334,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Una pausa frente al valle.",
+      "words": 5,
+      "chars": 26,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 2306,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "El gusto de quedarse.",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 38,
+      "vw": 2.6,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 2306,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Una buena mesa. Un futuro posible.",
+      "words": 6,
+      "chars": 34,
+      "lines": 2,
+      "size": 61.9,
+      "vw": 4.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 2636,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos encontramos alrededor de la mesa.",
+      "words": 6,
+      "chars": 37,
+      "lines": 2,
+      "size": 57.6,
+      "vw": 4,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 2972,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 8,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 5
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Manrope Variable",
+       "share": 0.87,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.13,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      17,
+      24,
+      36,
+      38,
+      58,
+      62,
+      68,
+      78
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Manrope Variable",
+      "size": 17,
+      "leading": 1.75,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.2
+     },
+     "measureChars": 59,
+     "max": {
+      "size": 77.8,
+      "vw": 5.4,
+      "font": "Cormorant Garamond Variable",
+      "text": "Una tierra.Una mesa."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.064,
+     "microSamples": [
+      "Quinua, Ayacucho · Restaurante de campo",
+      "La esencia de QuinuaQ",
+      "Nuestra razón de ser",
+      "Quinua, Ayacucho",
+      "Ven a Quinua",
+      "Conversemos"
+     ],
+     "upperShare": 0.09,
+     "centerShare": 0,
+     "smallText": 6
+    },
+    "eyebrows": [
+     {
+      "text": "Quinua, Ayacucho · Restaurante de campo",
+      "above": "Una tierra. Una mesa. Muchas historias.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 185
+     },
+     {
+      "text": "I — Nuestra cocina",
+      "above": "De esta tierra. Para tu mesa.",
+      "upper": false,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 1286
+     },
+     {
+      "text": "II — El lugar",
+      "above": "Una pausa frente al valle.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 2273
+     },
+     {
+      "text": "III — Casitas QuinuaQ",
+      "above": "El gusto de quedarse.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 2273
+     },
+     {
+      "text": "Quinua, Ayacucho",
+      "above": "Nos encontramos alrededor de la mesa.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 2929
+     }
+    ],
+    "numbered": [
+     {
+      "text": "01 / Cocina de origen",
+      "size": 12,
+      "top": 699
+     }
+    ],
+    "color": {
+     "bodyBg": "#f7f5ef",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.33,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ebe7dd",
+       "top": 88,
+       "hsl": {
+        "h": 43,
+        "s": 0.26,
+        "l": 0.89
+       }
+      },
+      {
+       "color": "#203e33",
+       "top": 2519,
+       "hsl": {
+        "h": 158,
+        "s": 0.32,
+        "l": 0.18
+       }
+      },
+      {
+       "color": "#152e26",
+       "top": 3180,
+       "hsl": {
+        "h": 161,
+        "s": 0.37,
+        "l": 0.13
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#566159",
+       "share": 0.3
+      },
+      {
+       "color": "#243b31",
+       "share": 0.25
+      },
+      {
+       "color": "#f7f5ef",
+       "share": 0.18
+      },
+      {
+       "color": "#cbd6ca",
+       "share": 0.09
+      },
+      {
+       "color": "#d9dfd6",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#203e33",
+      "hsl": {
+       "h": 158,
+       "s": 0.32,
+       "l": 0.18
+      },
+      "fg": "#f7f5ef"
+     },
+     "lowContrast": [
+      {
+       "text": "Quinua, Ayacucho · Restaurante de campo",
+       "ratio": 4.1,
+       "need": 4.5,
+       "size": 13,
+       "fg": "#946344",
+       "bg": "#ebe7dd"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 4,
+     "radius": 0,
+     "height": 51,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Saltar al contenido",
+      "Reservar",
+      "Reservar una mesa",
+      "Nuestra cocina"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 6,
+     "hairlineSamples": [
+      "header.site-header 1440px",
+      "div.hero-signature 557px",
+      "a.recognition 1440px",
+      "div 640px",
+      "div 640px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 4,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.38
+     }
+    ],
+    "nav": {
+     "links": 8,
+     "fixed": true,
+     "height": 88,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "manrope variable"
+    ]
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.97,
+    0.57,
+    1,
+    null,
+    1,
+    null,
+    null
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 5283,
+     "screens": 6.3,
+     "words": 300,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 21,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 2,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "image?url=%2Fimages%2Fb65272_img3f.jpg&w=640&q=7",
+      "image?url=%2Fimages%2Fb66433_img1f.jpg&w=640&q=7"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "✳"
+     ]
+    },
+    "hero": {
+     "text": "Una tierra. Una mesa. Muchas historias.",
+     "words": 6,
+     "chars": 39,
+     "lines": 3,
+     "size": 54,
+     "vw": 13.8,
+     "font": "Cormorant Garamond Variable",
+     "weight": 500,
+     "tracking": -0.035,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.88,
+     "top": 165,
+     "mixedFonts": [
+      "Cormorant Garamond Variable",
+      "Cormorant Garamond Variable italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Una tierra. Una mesa. Muchas historias.",
+     "words": 6,
+     "lines": 3,
+     "size": 54,
+     "font": "Cormorant Garamond Variable"
+    },
+    "headings": [
+     {
+      "text": "Una tierra. Una mesa. Muchas historias.",
+      "words": 6,
+      "chars": 39,
+      "lines": 3,
+      "size": 54,
+      "vw": 13.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.035,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 165,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Prácticas Sostenibles",
+      "words": 2,
+      "chars": 21,
+      "lines": 1,
+      "size": 23,
+      "vw": 5.9,
+      "font": "Cormorant Garamond Variable",
+      "weight": 600,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.48,
+      "top": 1078,
+      "tag": "strong",
+      "kind": "heading"
+     },
+     {
+      "text": "✳",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond Variable",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.08,
+      "top": 1080,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Ven por la cocina. Vuelve por lo que sientes.",
+      "words": 9,
+      "chars": 45,
+      "lines": 3,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 1253,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "De esta tierra. Para tu mesa.",
+      "words": 6,
+      "chars": 29,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2113,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Una pausa frente al valle.",
+      "words": 5,
+      "chars": 26,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 2889,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "El gusto de quedarse.",
+      "words": 4,
+      "chars": 21,
+      "lines": 1,
+      "size": 34,
+      "vw": 8.7,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.02,
+      "leading": 1.1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3420,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Una buena mesa. Un futuro posible.",
+      "words": 6,
+      "chars": 34,
+      "lines": 2,
+      "size": 42,
+      "vw": 10.8,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3684,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nos encontramos alrededor de la mesa.",
+      "words": 6,
+      "chars": 37,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Cormorant Garamond Variable",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 1.07,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 4150,
+      "mixedFonts": [
+       "Cormorant Garamond Variable",
+       "Cormorant Garamond Variable italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 3,
+     "over2Lines": 2,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 6,
+     "mixedFontHeadings": 5
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Manrope Variable",
+       "share": 0.86,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond Variable",
+       "share": 0.14,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      23,
+      34,
+      36,
+      42,
+      44,
+      48,
+      54
+     ],
+     "sizeCount": 12,
+     "notLoaded": [],
+     "body": {
+      "font": "Manrope Variable",
+      "size": 16,
+      "leading": 1.75,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 5.2
+     },
+     "measureChars": 44,
+     "max": {
+      "size": 54,
+      "vw": 13.8,
+      "font": "Cormorant Garamond Variable",
+      "text": "Una tierra.Una mesa."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.069,
+     "microSamples": [
+      "Quinua, Ayacucho · Restaurante de campo",
+      "La esencia de QuinuaQ",
+      "Nuestra razón de ser",
+      "Quinua, Ayacucho",
+      "Ven a Quinua",
+      "Conversemos"
+     ],
+     "upperShare": 0.09,
+     "centerShare": 0,
+     "smallText": 11
+    },
+    "eyebrows": [
+     {
+      "text": "Quinua, Ayacucho · Restaurante de campo",
+      "above": "Una tierra. Una mesa. Muchas historias.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 124
+     },
+     {
+      "text": "La mesa está puesta.",
+      "above": "✳",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 1016
+     },
+     {
+      "text": "La esencia de QuinuaQ",
+      "above": "Ven por la cocina. Vuelve por lo que sie",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1216
+     },
+     {
+      "text": "I — Nuestra cocina",
+      "above": "De esta tierra. Para tu mesa.",
+      "upper": false,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 13,
+      "top": 2064
+     },
+     {
+      "text": "II — El lugar",
+      "above": "Una pausa frente al valle.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 2857
+     },
+     {
+      "text": "III — Casitas QuinuaQ",
+      "above": "El gusto de quedarse.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3389
+     },
+     {
+      "text": "Nuestra razón de ser",
+      "above": "Una buena mesa. Un futuro posible.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 3647
+     },
+     {
+      "text": "Quinua, Ayacucho",
+      "above": "Nos encontramos alrededor de la mesa.",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 4113
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f7f5ef",
+     "bodyBgHsl": {
+      "h": 45,
+      "s": 0.33,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ebe7dd",
+       "top": 76,
+       "hsl": {
+        "h": 43,
+        "s": 0.26,
+        "l": 0.89
+       }
+      },
+      {
+       "color": "#203e33",
+       "top": 3589,
+       "hsl": {
+        "h": 158,
+        "s": 0.32,
+        "l": 0.18
+       }
+      },
+      {
+       "color": "#152e26",
+       "top": 4498,
+       "hsl": {
+        "h": 161,
+        "s": 0.37,
+        "l": 0.13
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#566159",
+       "share": 0.3
+      },
+      {
+       "color": "#243b31",
+       "share": 0.22
+      },
+      {
+       "color": "#f7f5ef",
+       "share": 0.19
+      },
+      {
+       "color": "#cbd6ca",
+       "share": 0.09
+      },
+      {
+       "color": "#d9dfd6",
+       "share": 0.08
+      }
+     ],
+     "button": {
+      "bg": "#203e33",
+      "hsl": {
+       "h": 158,
+       "s": 0.32,
+       "l": 0.18
+      },
+      "fg": "#f7f5ef"
+     },
+     "lowContrast": [
+      {
+       "text": "Quinua, Ayacucho · Restaurante de campo",
+       "ratio": 4.1,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#946344",
+       "bg": "#ebe7dd"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 7,
+     "inHero": 4,
+     "radius": 0,
+     "height": 50,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Saltar al contenido",
+      "Reservar",
+      "Reservar una mesa",
+      "Nuestra cocina"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 5,
+     "hairlineSamples": [
+      "header.site-header 390px",
+      "a.recognition 390px",
+      "div 350px",
+      "div 350px",
+      "div.footer-bottom.wrap 350px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 4,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.3
+     }
+    ],
+    "nav": {
+     "links": 4,
+     "fixed": true,
+     "height": 76,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "cormorant garamond variable",
+     "manrope variable"
+    ]
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"Una tierra. Una mesa. Muchas historias.\" → 3 lines (6 words, 77.8px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "5 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "5 eyebrow/kicker label(s) above headings: \"Quinua, Ayacucho · Restaurante de campo\" above \"Una tierra. Una mesa. Muchas historias.\"; \"I — Nuestra cocina\" above \"De esta tierra. Para tu mesa.\"; \"II — El lugar\" above \"Una pausa frente al valle.\"; \"III — Casitas QuinuaQ\" above \"El gusto de quedarse.\"; \"Quinua, Ayacucho\" above \"Nos encontramos alrededor de la mesa.\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "numbering",
+   "width": 1440,
+   "message": "Decorative index numbers: \"01 / Cocina de origen\"",
+   "fix": "Remove them. If order truly matters, write it into the words (\"First, …\") or use a real <ol>."
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "6 tiny uppercase letter-spaced labels (e.g. \"Quinua, Ayacucho · Restaurante de campo\", \"La esencia de QuinuaQ\", \"Nuestra razón de ser\", \"Quinua, Ayacucho\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: ✳",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "6 thin rule(s)/divider line(s): header.site-header 1440px | div.hero-signature 557px | a.recognition 1440px | div 640px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #f7f5ef, section #ebe7dd, text #f7f5ef).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Low-contrast text: \"Quinua, Ayacucho · Restaurante de campo\" 4.1:1 needs 4.5:1",
+   "fix": "Darken or lighten the text colour.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "12 different font sizes (12, 13, 14, 15, 17, 24, 36, 38, 58, 62, 68, 78).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (5.2:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "6 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"Una tierra. Una mesa. Muchas historias.\" (screen 4, 100% hidden); \"Ven por la cocina. Vuelve por lo que sientes.\" (screen 4, 100% hidden); \"De esta tierra. Para tu mesa.\" (screen 4, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 0 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "2 headline(s) wrap past two lines at 390px: \"Una tierra. Una mesa. Muchas historias.\" → 3 lines (6 words, 54px); \"Ven por la cocina. Vuelve por lo que sientes.\" → 3 lines (9 words, 44px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "F:\\PROYECTOS\\directorio\\QuinuaQ\\.taste-skill\\before\\desktop-fold.jpg",
+   "pages": [
+    "F:\\PROYECTOS\\directorio\\QuinuaQ\\.taste-skill\\before\\desktop-page-01.jpg"
+   ]
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "F:\\PROYECTOS\\directorio\\QuinuaQ\\.taste-skill\\before\\mobile-fold.jpg",
+   "pages": [
+    "F:\\PROYECTOS\\directorio\\QuinuaQ\\.taste-skill\\before\\mobile-page-01.jpg"
+   ]
+  }
+ ]
+}
