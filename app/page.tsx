@@ -1,41 +1,41 @@
 import type { Metadata } from "next";
 import { RestaurantHeroVideo } from "@/components/RestaurantHeroVideo";
-import { GloriaHorarios } from "@/components/GloriaHorarios";
-import { GloriaMenu } from "@/components/GloriaMenu";
-import { GloriaCartaCards } from "@/components/GloriaCartaCards";
-import { GloriaComoLlegar } from "@/components/GloriaComoLlegar";
-import { GloriaReviews } from "@/components/GloriaReviews";
-import { GloriaReservas } from "@/components/GloriaReservas";
-import { GloriaCasitasEvents } from "@/components/GloriaCasitasEvents";
+import { QqHorarios } from "@/components/QqHorarios";
+import { QqMenu } from "@/components/QqMenu";
+import { QqCarta } from "@/components/QqCarta";
+import { QqComoLlegar } from "@/components/QqComoLlegar";
+import { QqOpiniones } from "@/components/QqOpiniones";
+import { QqReservas } from "@/components/QqReservas";
+import { QqValleProposito } from "@/components/QqValleProposito";
 
 export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default function Home() {
   return (
-    <main className="gloria-page-root">
+    <main className="qq-page-root">
       {/* 1. Video hero */}
       <RestaurantHeroVideo />
 
       {/* 2. Visítanos: Horarios de Atención */}
-      <GloriaHorarios />
+      <QqHorarios />
 
       {/* 3. Nuestro Menú: Narrative & 2-Column Showcase with Quote Card */}
-      <GloriaMenu />
+      <QqMenu />
 
       {/* 4. Nuestra Carta: 4 Collection Cards + PDF Download */}
-      <GloriaCartaCards />
+      <QqCarta />
 
       {/* 5. Ubicación: Google Maps & Waze Directions Cards */}
-      <GloriaComoLlegar />
+      <QqComoLlegar />
 
       {/* 6. Opiniones (enlace a Google) y reconocimientos verificables */}
-      <GloriaReviews />
+      <QqOpiniones />
 
       {/* 7. Reservas: WhatsApp Table Planner Card */}
-      <GloriaReservas />
+      <QqReservas />
 
       {/* 8. Valle & Propósito: Casitas QuinuaQ & Mama Alice */}
-      <GloriaCasitasEvents />
+      <QqValleProposito />
     </main>
   );
 }

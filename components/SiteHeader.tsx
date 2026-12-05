@@ -15,7 +15,7 @@ export function Logo({ light = false }: { light?: boolean }) {
       width={120}
       height={68}
       priority
-      className={`gloria-logo-img ${light ? "gloria-logo-light" : ""}`}
+      className={`qq-logo-img ${light ? "qq-logo-light" : ""}`}
     />
   );
 }
@@ -36,38 +36,38 @@ export function SiteHeader() {
   }, [pathname]);
 
   return (
-    <header className="gloria-header">
-      <div className="gloria-header-inner">
+    <header className="qq-header">
+      <div className="qq-header-inner">
         {/* Brand Logo in natural colors */}
-        <Link href="/" className="gloria-brand" aria-label="QuinuaQ Restaurante">
+        <Link href="/" className="qq-brand" aria-label="QuinuaQ Restaurante">
           <Image
             src="/logo-quinuaq.png"
             alt="QuinuaQ Restaurante"
             width={120}
             height={68}
             priority
-            className="gloria-logo-img"
+            className="qq-logo-img"
           />
         </Link>
 
-        {/* Desktop Navigation — 1:1 with La Gloria del Campo */}
-        <nav className="gloria-desktop-nav" aria-label="Navegación principal">
+        {/* Desktop Navigation */}
+        <nav className="qq-desktop-nav" aria-label="Navegación principal">
           <Link href="/cocina">CARTA</Link>
           <a href="#reservas">RESERVAS</a>
           <a href="#como-llegar">COMO LLEGAR</a>
-          <a href={lodgingUrl} target="_blank" rel="noopener noreferrer" className="gloria-casitas-link">
+          <a href={lodgingUrl} target="_blank" rel="noopener noreferrer" className="qq-casitas-link">
             CASITAS ↗
           </a>
         </nav>
 
         {/* Right CTA Button & Mobile Toggle */}
-        <div className="gloria-header-actions">
-          <a href="#reservas" className="gloria-reservas-btn">
+        <div className="qq-header-actions">
+          <a href="#reservas" className="qq-reservas-btn">
             Reservas
           </a>
 
           <button
-            className="gloria-menu-toggle"
+            className="qq-menu-toggle"
             aria-label="Abrir menú"
             aria-haspopup="dialog"
             aria-expanded={menuOpen}
@@ -86,7 +86,7 @@ export function SiteHeader() {
       {/* Mobile Slide-over Dialog */}
       <dialog
         ref={dialogRef}
-        className="gloria-mobile-dialog"
+        className="qq-mobile-dialog"
         onClose={() => setMenuOpen(false)}
         aria-label="Menú principal"
       >

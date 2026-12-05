@@ -3,48 +3,48 @@ import Link from "next/link";
 import { googleMaps, lodgingUrl, whatsapp } from "@/lib/site";
 import { Arrow } from "./Editorial";
 
-export function GloriaFooter() {
+export function QqFooter() {
   return (
-    <footer className="gloria-footer" aria-label="Pie de página QuinuaQ">
-      <div className="gloria-container">
+    <footer className="qq-footer" aria-label="Pie de página QuinuaQ">
+      <div className="qq-container">
         {/* Brand Header */}
-        <div className="gloria-footer-top">
-          <Link href="/" className="gloria-footer-brand">
+        <div className="qq-footer-top">
+          <Link href="/" className="qq-footer-brand">
             <Image
               src="/logo-quinuaq.png"
               alt="QuinuaQ Restaurante"
               width={140}
               height={78}
-              className="gloria-footer-logo"
+              className="qq-footer-logo"
             />
           </Link>
-          <p className="gloria-footer-tagline">
+          <p className="qq-footer-tagline">
             Cocina andina a la leña, hospitalidad de campo y formación comunitaria en el valle de Quinua, Ayacucho.
           </p>
         </div>
 
-        {/* 2 Framed Info Boxes (1:1 with La Gloria del Campo) */}
-        <div className="gloria-footer-boxes">
+        {/* 2 Framed Info Boxes */}
+        <div className="qq-footer-boxes">
           {/* Box 1: Contáctenos */}
-          <div className="gloria-footer-box">
-            <h3 className="gloria-footer-box-title">Contáctenos</h3>
-            <ul className="gloria-footer-box-list">
+          <div className="qq-footer-box">
+            <h3 className="qq-footer-box-title">Contáctenos</h3>
+            <ul className="qq-footer-box-list">
               <li>
-                <span className="gloria-box-label">WhatsApp:</span>
+                <span className="qq-box-label">WhatsApp:</span>
                 <a href={whatsapp} target="_blank" rel="noopener noreferrer">
                   +51 946 393 256
                 </a>
               </li>
               <li>
-                <span className="gloria-box-label">Teléfono:</span>
+                <span className="qq-box-label">Teléfono:</span>
                 <a href="tel:+51946393256">+51 946 393 256</a>
               </li>
               <li>
-                <span className="gloria-box-label">Correo:</span>
+                <span className="qq-box-label">Correo:</span>
                 <a href="mailto:info.quinuaq@gmail.com">info.quinuaq@gmail.com</a>
               </li>
               <li>
-                <span className="gloria-box-label">Ubicación:</span>
+                <span className="qq-box-label">Ubicación:</span>
                 <a href={googleMaps} target="_blank" rel="noopener noreferrer">
                   Lorenzayocc s/n, Quinua, Ayacucho
                 </a>
@@ -53,32 +53,32 @@ export function GloriaFooter() {
           </div>
 
           {/* Box 2: Horarios */}
-          <div className="gloria-footer-box">
-            <h3 className="gloria-footer-box-title">Horarios de Atención</h3>
-            <ul className="gloria-footer-box-list">
+          <div className="qq-footer-box">
+            <h3 className="qq-footer-box-title">Horarios de Atención</h3>
+            <ul className="qq-footer-box-list">
               <li>
-                <span className="gloria-box-label">Lunes y Miércoles a Domingo:</span>
+                <span className="qq-box-label">Lunes y Miércoles a Domingo:</span>
                 <strong>09:30 am – 05:00 pm</strong>
               </li>
               <li>
-                <span className="gloria-box-label">Martes:</span>
+                <span className="qq-box-label">Martes:</span>
                 <span>Cerrado (Mantenimiento de huerto y fuegos)</span>
               </li>
               <li>
-                <span className="gloria-box-label">Feriados y Fines de Semana:</span>
+                <span className="qq-box-label">Feriados y Fines de Semana:</span>
                 <span>Atención normal previa reserva recomendada</span>
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Social Icons Row in Terracotta Circles */}
-        <div className="gloria-footer-social-row">
+        {/* Social Icons Row en círculos de color de marca */}
+        <div className="qq-footer-social-row">
           <a
             href="https://www.instagram.com/quinuaq/"
             target="_blank"
             rel="noopener noreferrer"
-            className="gloria-social-circle"
+            className="qq-social-circle"
             aria-label="Instagram de QuinuaQ"
           >
             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
@@ -89,7 +89,7 @@ export function GloriaFooter() {
             href="https://www.facebook.com/quinuaq/"
             target="_blank"
             rel="noopener noreferrer"
-            className="gloria-social-circle"
+            className="qq-social-circle"
             aria-label="Facebook de QuinuaQ"
           >
             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
@@ -100,7 +100,7 @@ export function GloriaFooter() {
             href={whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="gloria-social-circle"
+            className="qq-social-circle"
             aria-label="WhatsApp directo con QuinuaQ"
           >
             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
@@ -111,7 +111,7 @@ export function GloriaFooter() {
             href={googleMaps}
             target="_blank"
             rel="noopener noreferrer"
-            className="gloria-social-circle"
+            className="qq-social-circle"
             aria-label="Google Maps QuinuaQ"
           >
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2">
@@ -122,9 +122,9 @@ export function GloriaFooter() {
         </div>
 
         {/* Bottom Legal & Casitas Link */}
-        <div className="gloria-footer-bottom">
+        <div className="qq-footer-bottom">
           <p>© {new Date().getFullYear()} QuinuaQ Restaurante. Todos los derechos reservados.</p>
-          <div className="gloria-footer-links">
+          <div className="qq-footer-links">
             <a href="https://www.mamaalice.org/" target="_blank" rel="noopener noreferrer">
               Mama Alice Perú <Arrow diagonal />
             </a>

@@ -29,34 +29,34 @@ const categories = [
   },
 ];
 
-export function GloriaCartaCards() {
+export function QqCarta() {
   return (
-    <section className="gloria-section gloria-carta-section" id="carta" aria-labelledby="carta-collections-title">
-      <div className="gloria-container">
-        <span className="gloria-kicker">NUESTRA CARTA</span>
-        <h2 id="carta-collections-title" className="gloria-heading-center">
-          Colecciones de la <span className="gloria-accent">Cocina de QuinuaQ</span>
+    <section className="qq-section qq-carta-section" id="carta" aria-labelledby="carta-collections-title">
+      <div className="qq-container">
+        <span className="qq-kicker">NUESTRA CARTA</span>
+        <h2 id="carta-collections-title" className="qq-heading-center">
+          Colecciones de la <span className="qq-accent">Cocina de QuinuaQ</span>
         </h2>
-        <p className="gloria-sub-center">
+        <p className="qq-sub-center">
           Los fuegos de nuestro horno a leña se encienden esperando tu llegada al valle.
         </p>
 
-        <div className="gloria-carta-grid">
+        <div className="qq-carta-grid">
           {categories.map((cat, idx) => (
-            <div key={idx} className="gloria-collection-card">
-              <div className="gloria-card-media" style={{ position: "relative" }}>
+            <div key={idx} className="qq-collection-card">
+              <div className="qq-card-media" style={{ position: "relative" }}>
                 <Image
                   src={cat.image}
                   alt={cat.title}
                   fill
                   sizes="(max-width: 768px) 100vw, 25vw"
-                  className="gloria-card-img"
+                  className="qq-card-img"
                 />
               </div>
-              <div className="gloria-card-body">
-                <h3 className="gloria-card-title">{cat.title}</h3>
-                <p className="gloria-card-desc">{cat.desc}</p>
-                <Link href={cat.action} className="gloria-card-link">
+              <div className="qq-card-body">
+                <h3 className="qq-card-title">{cat.title}</h3>
+                <p className="qq-card-desc">{cat.desc}</p>
+                <Link href={cat.action} className="qq-card-link">
                   Ver carta <Arrow />
                 </Link>
               </div>
@@ -64,8 +64,8 @@ export function GloriaCartaCards() {
           ))}
         </div>
 
-        <div className="gloria-pdf-cta">
-          <a href="/menu-quinuaq.pdf" target="_blank" rel="noopener noreferrer" className="gloria-btn-outline-dark">
+        <div className="qq-pdf-cta">
+          <a href="/menu-quinuaq.pdf" target="_blank" rel="noopener noreferrer" className="qq-btn-outline-dark">
             Descargar Carta Completa en PDF <Arrow diagonal />
           </a>
         </div>

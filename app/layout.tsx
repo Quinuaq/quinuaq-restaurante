@@ -2,7 +2,7 @@ import { googleMaps } from "@/lib/site";
 import type { Metadata } from "next";
 import "@fontsource-variable/cormorant-garamond";
 import "@fontsource-variable/manrope";
-import { GloriaFooter } from "@/components/GloriaFooter";
+import { QqFooter } from "@/components/QqFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { SiteMotion } from "@/components/SiteMotion";
@@ -62,7 +62,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <div id="main-content" tabIndex={-1}>
           {children}
         </div>
-        <GloriaFooter />
+        <QqFooter />
         <FloatingWhatsApp />
         <SiteMotion />
       </body>

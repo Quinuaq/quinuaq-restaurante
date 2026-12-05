@@ -36,7 +36,7 @@ export function MenuShowcase() {
           </Link>
         </div>
 
-        {/* Right Column: 2x2 Photo Collage (Inspired by La Gloria del Campo) */}
+        {/* Right Column: 2x2 Photo Collage (referencia: restaurantes campestres) */}
         <div className="menu-photo-collage" aria-hidden="true">
           <figure className="collage-item collage-item-1">
             <Image

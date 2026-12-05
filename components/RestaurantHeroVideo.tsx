@@ -34,8 +34,8 @@ export function RestaurantHeroVideo() {
   };
 
   return (
-    <section className="gloria-hero" aria-label="QuinuaQ Restaurante">
-      <div className="gloria-hero-inner">
+    <section className="qq-hero" aria-label="QuinuaQ Restaurante">
+      <div className="qq-hero-inner">
         <video
           ref={videoRef}
           autoPlay
@@ -46,7 +46,7 @@ export function RestaurantHeroVideo() {
           poster="/videos/hero-quinuaq-poster.webp"
           disablePictureInPicture
           disableRemotePlayback
-          className="gloria-hero-video"
+          className="qq-hero-video"
           onPlay={() => setPaused(false)}
           onPause={() => setPaused(true)}
           aria-hidden="true"
@@ -55,12 +55,12 @@ export function RestaurantHeroVideo() {
           <source src="/videos/hero-quinuaq-1280.mp4" type="video/mp4" />
         </video>
 
-        <div className="gloria-hero-scrim" aria-hidden="true" />
+        <div className="qq-hero-scrim" aria-hidden="true" />
 
-        <div className="gloria-hero-content">
-          <h1 className="gloria-hero-title">QUINUAQ RESTAURANTE</h1>
-          <p className="gloria-hero-sub">restaurante campestre en Quinua, Ayacucho</p>
-          <a href="#reservas" className="gloria-hero-btn">
+        <div className="qq-hero-content">
+          <h1 className="qq-hero-title">QUINUAQ RESTAURANTE</h1>
+          <p className="qq-hero-sub">restaurante campestre en Quinua, Ayacucho</p>
+          <a href="#reservas" className="qq-hero-btn">
             RESERVA TU MESA
           </a>
         </div>

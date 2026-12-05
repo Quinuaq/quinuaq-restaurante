@@ -24,25 +24,25 @@ const distinctions = [
   },
 ];
 
-export function GloriaReviews() {
+export function QqOpiniones() {
   return (
-    <section className="gloria-section gloria-reviews-section" id="opiniones" aria-labelledby="opiniones-title">
-      <div className="gloria-container">
-        <span className="gloria-kicker">OPINIONES Y RECONOCIMIENTOS</span>
-        <h2 id="opiniones-title" className="gloria-heading-center">
-          Lo que dicen <span className="gloria-accent">de QuinuaQ</span>
+    <section className="qq-section qq-reviews-section" id="opiniones" aria-labelledby="opiniones-title">
+      <div className="qq-container">
+        <span className="qq-kicker">OPINIONES Y RECONOCIMIENTOS</span>
+        <h2 id="opiniones-title" className="qq-heading-center">
+          Lo que dicen <span className="qq-accent">de QuinuaQ</span>
         </h2>
-        <p className="gloria-sub-center">
+        <p className="qq-sub-center">
           Las opiniones de nuestros comensales están publicadas en Google. Léelas sin filtros antes de tu visita.
         </p>
 
-        <div className="gloria-reviews-grid">
+        <div className="qq-reviews-grid">
           {distinctions.map((item) => (
-            <div key={item.title} className="gloria-review-card">
-              <p className="gloria-review-text">
+            <div key={item.title} className="qq-review-card">
+              <p className="qq-review-text">
                 <strong>{item.title}</strong>
               </p>
-              <div className="gloria-review-author">
+              <div className="qq-review-author">
                 <span>{item.detail}</span>
                 {item.href && (
                   <a href={item.href} target="_blank" rel="noopener noreferrer">
@@ -54,8 +54,8 @@ export function GloriaReviews() {
           ))}
         </div>
 
-        <div className="gloria-reviews-cta">
-          <a href={googleReviews} target="_blank" rel="noopener noreferrer" className="gloria-btn-outline-dark">
+        <div className="qq-reviews-cta">
+          <a href={googleReviews} target="_blank" rel="noopener noreferrer" className="qq-btn-outline-dark">
             Leer las reseñas en Google Maps <Arrow diagonal />
           </a>
         </div>
