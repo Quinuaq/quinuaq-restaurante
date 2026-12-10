@@ -55,7 +55,7 @@ export function SiteHeader() {
         <nav className="qq-desktop-nav" aria-label="Navegación principal">
           <Link href="/cocina">CARTA</Link>
           <a href={homeAnchor("#reservas")}>RESERVAS</a>
-          <a href={homeAnchor("#como-llegar")}>COMO LLEGAR</a>
+          <a href={homeAnchor("#como-llegar")}>CÓMO LLEGAR</a>
           <a href={lodgingUrl} target="_blank" rel="noopener noreferrer" className="qq-casitas-link">
             CASITAS ↗
           </a>
