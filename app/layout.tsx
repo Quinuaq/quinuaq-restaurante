@@ -43,7 +43,7 @@ const restaurantSchema = {
   menu: "/menu-quinuaq.pdf",
   acceptsReservations: "True",
   telephone: "+51 946 393 256",
-  address: { "@type": "PostalAddress", streetAddress: "Lorenzayocc s/n", addressLocality: "Quinua", addressRegion: "Ayacucho", addressCountry: "PE" },
+  address: { "@type": "PostalAddress", streetAddress: "Jr. 9 de Diciembre s/n, Lorenzayocc", addressLocality: "Quinua", addressRegion: "Ayacucho", addressCountry: "PE" },
   geo: { "@type": "GeoCoordinates", latitude: -13.0439825, longitude: -74.1452178 },
   hasMap: googleMaps,
   openingHoursSpecification: [

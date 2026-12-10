@@ -46,7 +46,7 @@ export function QqFooter() {
               <li>
                 <span className="qq-box-label">Ubicación:</span>
                 <a href={googleMaps} target="_blank" rel="noopener noreferrer">
-                  Lorenzayocc s/n, Quinua, Ayacucho
+                  Jr. 9 de Diciembre s/n, Lorenzayocc, Quinua
                 </a>
               </li>
             </ul>
@@ -123,7 +123,7 @@ export function QqFooter() {
 
         {/* Bottom Legal & Casitas Link */}
         <div className="qq-footer-bottom">
-          <p>© {new Date().getFullYear()} QuinuaQ Restaurante. Todos los derechos reservados.</p>
+          <p>© {new Date().getFullYear()} QUINUAQ S.A.C. · RUC 20604003734. Todos los derechos reservados.</p>
           <div className="qq-footer-links">
             <a href="https://www.mamaalice.org/" target="_blank" rel="noopener noreferrer">
               Mama Alice Perú <Arrow diagonal />

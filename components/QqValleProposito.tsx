@@ -31,7 +31,7 @@ export function QqValleProposito() {
               <span className="qq-kicker-sm">ALOJAMIENTO DE CAMPO</span>
               <h3 className="qq-crossover-title">Casitas QuinuaQ</h3>
               <p className="qq-crossover-desc">
-                Suites de campo con chimeneas ecológicas, tina panorámica, ventanales a los queñuales y desayuno de campo incluido. El refugio perfecto para desconectar en Ayacucho.
+                Casitas de campo y habitaciones independientes con chimenea, ventanales hacia los queñuales y desayuno andino incluido. El refugio ideal para desconectar en Quinua, Ayacucho.
               </p>
               <a
                 href={lodgingUrl}

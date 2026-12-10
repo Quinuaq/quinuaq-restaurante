@@ -24,6 +24,7 @@ export function SiteHeader() {
   const pathname = usePathname();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [menuOpen, setMenuOpen] = useState(false);
+  const homeAnchor = (hash: string) => (pathname === "/" ? hash : `/${hash}`);
 
   const closeMenu = () => {
     dialogRef.current?.close();
@@ -53,8 +54,8 @@ export function SiteHeader() {
         {/* Desktop Navigation */}
         <nav className="qq-desktop-nav" aria-label="Navegación principal">
           <Link href="/cocina">CARTA</Link>
-          <a href="#reservas">RESERVAS</a>
-          <a href="#como-llegar">COMO LLEGAR</a>
+          <a href={homeAnchor("#reservas")}>RESERVAS</a>
+          <a href={homeAnchor("#como-llegar")}>COMO LLEGAR</a>
           <a href={lodgingUrl} target="_blank" rel="noopener noreferrer" className="qq-casitas-link">
             CASITAS ↗
           </a>
@@ -62,7 +63,7 @@ export function SiteHeader() {
 
         {/* Right CTA Button & Mobile Toggle */}
         <div className="qq-header-actions">
-          <a href="#reservas" className="qq-reservas-btn">
+          <a href={homeAnchor("#reservas")} className="qq-reservas-btn">
             Reservas
           </a>
 
@@ -100,10 +101,10 @@ export function SiteHeader() {
           <Link href="/cocina" onClick={closeMenu}>
             Carta <Arrow />
           </Link>
-          <a href="#reservas" onClick={closeMenu}>
+          <a href={homeAnchor("#reservas")} onClick={closeMenu}>
             Reservas <Arrow />
           </a>
-          <a href="#como-llegar" onClick={closeMenu}>
+          <a href={homeAnchor("#como-llegar")} onClick={closeMenu}>
             Cómo llegar <Arrow />
           </a>
           <a href={lodgingUrl} onClick={closeMenu} target="_blank" rel="noopener noreferrer">
@@ -114,7 +115,7 @@ export function SiteHeader() {
           </Link>
         </nav>
         <div className="dialog-cta">
-          <a href="#reservas" className="action action-solid" onClick={closeMenu}>
+          <a href={homeAnchor("#reservas")} className="action action-solid" onClick={closeMenu}>
             Reservar mesa <Arrow diagonal />
           </a>
           <p className="dialog-info">
