@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { lodgingUrl } from "@/lib/site";
+import { eventsUrl, lodgingUrl } from "@/lib/site";
 import { Arrow, CloseIcon } from "./Editorial";
 
 export function Logo({ light = false }: { light?: boolean }) {
@@ -56,6 +56,7 @@ export function SiteHeader() {
           <Link href="/cocina">CARTA</Link>
           <a href={homeAnchor("#reservas")}>RESERVAS</a>
           <a href={homeAnchor("#como-llegar")}>CÓMO LLEGAR</a>
+          <a href={eventsUrl}>EVENTOS</a>
           <a href={lodgingUrl} target="_blank" rel="noopener noreferrer" className="qq-casitas-link">
             CASITAS ↗
           </a>
@@ -106,6 +107,9 @@ export function SiteHeader() {
           </a>
           <a href={homeAnchor("#como-llegar")} onClick={closeMenu}>
             Cómo llegar <Arrow />
+          </a>
+          <a href={eventsUrl} onClick={closeMenu}>
+            Eventos <Arrow />
           </a>
           <a href={lodgingUrl} onClick={closeMenu} target="_blank" rel="noopener noreferrer">
             Casitas QuinuaQ <Arrow diagonal />
